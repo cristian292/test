@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080e1c">
+<meta name="description" content="Un mic univers de gânduri frumoase, adunate printre stele.">
+<title>Un colț doar al nostru</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="mesaje.js"></script><script defer src="script.js"></script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="ambient" aria-hidden="true"></div>
+<section id="welcome" aria-labelledby="welcome-title">
+ <span class="eyebrow">UN MIC LOC, DEPARTE DE ZGOMOT</span>
+ <div class="welcome-star" aria-hidden="true">✧</div>
+ <h1 id="welcome-title">Dintre toate stelele,<br>tot pe tine <em>te-aș alege.</em></h1>
+ <p>Am lăsat câteva gânduri pe cer.<br>Sunt aici, oricând ai nevoie de ele.</p>
+ <button id="enter" class="pill">Intră în universul nostru <span aria-hidden="true">↗</span></button>
+ <span class="welcome-foot">PENTRU TINE. ȘI NUMAI PENTRU TINE.</span>
+</section>
+<main id="universe" inert>
+ <header><a class="wordmark" href="./" aria-label="Un colț doar al nostru, început"><span aria-hidden="true">✧</span> noi, printre stele</a><span class="header-note">un cer întreg. un singur noi.</span></header>
+ <section class="intro" aria-labelledby="title"><span class="eyebrow">COORDONATELE MELE PREFERATE: LÂNGĂ TINE</span><h1 id="title">Un colț<br>doar <em>al nostru.</em></h1><p>Unele lucruri sunt prea frumoase ca să rămână nespuse.<br class="desktop-break"> Așa că le-am pus printre stele.</p></section>
+ <section class="constellation" aria-label="Constelația noastră: alege o stea pentru a citi un mesaj">
+  <svg class="connections" viewBox="0 0 1000 420" preserveAspectRatio="none" aria-hidden="true"><path d="M100 245 L270 110 L465 205 L650 75 L855 175 L740 330 L465 205"/></svg>
+  <div id="stars"></div>
+  <span class="sky-caption">FIECARE STEA, UN GÂND PENTRU TINE</span>
+ </section>
+ <footer><div class="hint"><span class="little-star" aria-hidden="true">✦</span><div>Atinge o stea. Descoperă un gând.<small id="progress" aria-live="polite">0 din 6 stele descoperite</small></div></div><button id="letter" class="letter-button"><span aria-hidden="true">✉</span> O scrisoare pentru tine <span aria-hidden="true">↗</span></button></footer>
+ <div class="bottom-note">ORIUNDE AM FI, AVEM ACELAȘI CER DEASUPRA.</div>
+</main>
+<dialog id="message-dialog" aria-labelledby="message-title"><form method="dialog"><button class="close" aria-label="Închide mesajul">×</button></form><span id="message-kicker" class="eyebrow"></span><span class="dialog-star" aria-hidden="true">✧</span><h2 id="message-title"></h2><div id="message-body"></div><span class="signature" id="signature"></span></dialog>
+</body></html>
